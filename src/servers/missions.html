@@ -183,6 +183,7 @@ Full terms governed by the laws of England and Wales.
 
                     <p class="missions-info-text view-anim">
                         With a custom <span class="special-text">per-player economy</span>, <span class="special-text">mission chains</span>, <span class="special-text">companies</span>,
+                        <span class="special-text">seasons</span>, <span class="special-text">mining</span>, <span class="special-text">surveying</span>,
                         <span class="special-text">insightful UI</span> and more, every mission pushes you to be the best
                         Stormworker.
                     </p>
@@ -198,7 +199,7 @@ Full terms governed by the laws of England and Wales.
                         <div class="card-content">
                             <p>
                                 Take on missions across the map with support for co-op play. Complete missions to earn money, reputation and climb the ranks.
-                                With a variety of mission types and clear progression, you will never get bored.
+                                Complete missions early for extra money, XP and reputation! With a variety of mission types and clear progression, you will never get bored.
                             </p>
                         </div>
                     </div>
@@ -274,6 +275,96 @@ Full terms governed by the laws of England and Wales.
 
                     <div class="card view-anim">
                         <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:calendar-outline"></iconify-icon>
+                            <h4 class="card-title">Seasons</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Missions is built around season-based content, with fresh content and changes each season.
+                                Use the in-game info UI on your screen to see the current season, and <span class="highlight">?reset</span> if you're
+                                returning after a new season and want a fresh start.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:diamond-outline"></iconify-icon>
+                            <h4 class="card-title">Mining</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Mine ore at mining sites marked on the map, then transport it to an ore depot to sell it for rewards.
+                                Some sites are underwater, and some ores are more valuable than others but harder to retrieve.
+                                Use <span class="highlight">?minesites</span>/<span class="highlight">?mis</span> to find the closest mining site to you.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:pricetags-outline"></iconify-icon>
+                            <h4 class="card-title">Resources System</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Different resources have different values. Fish depots accept fish while ore depots accept ore, and depots
+                                prioritise selling your most valuable resources first. Use <span class="highlight">?resources</span>/<span class="highlight">?res</span>
+                                to view resource values and <span class="highlight">?inspect (vehicle ID)</span> to see what your vehicle is carrying.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:fish-outline"></iconify-icon>
+                            <h4 class="card-title">Dynamic Fishing</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Our server comes with a custom fish spawner system. More valuable fish spawn deeper in the ocean,
+                                while hotspots boost spawn rates and limits.
+                                Consider fishing in the deep ocean for the best catches!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:compass-outline"></iconify-icon>
+                            <h4 class="card-title">Surveying</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Random survey zones appear around the map. Stay in one for a set duration to survey it and reward
+                                everyone in the zone. Zones linked to "Chuckles Surveying LLC" require membership in the company but offer much
+                                better rewards. Watch out for threats, too!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
+                            <iconify-icon class="card-icon" icon="ion:trophy-outline"></iconify-icon>
+                            <h4 class="card-title">Achievements & Milestones</h4>
+                        </div>
+
+                        <div class="card-content">
+                            <p>
+                                Earn over 40 achievements, track over 15 statistics and unlock over 25 rank milestones as you play.
+                                Use <span class="highlight">?achievements</span>, <span class="highlight">?stats</span> and <span class="highlight">?milestones</span>
+                                in-game to view your progress.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card view-anim">
+                        <div class="card-header">
                             <iconify-icon class="card-icon" icon="ion:code-outline"></iconify-icon>
                             <h4 class="card-title">User-Friendly</h4>
                         </div>
@@ -281,7 +372,8 @@ Full terms governed by the laws of England and Wales.
                         <div class="card-content">
                             <p>
                                 Our servers aim to guide you and make your experience as smooth as possible, and Missions is no exception.
-                                With a custom UI, helpful occasional tips, and a focus on user-friendliness, you can focus on the fun parts of the server without getting confused.
+                                With a custom UI, helpful occasional tips, in-game guides via <span class="highlight">?guides</span> and <span class="highlight">?intro</span>,
+                                and a focus on user-friendliness, you can focus on the fun parts of the server without getting confused.
                             </p>
                         </div>
                     </div>
@@ -514,9 +606,11 @@ Full terms governed by the laws of England and Wales.
                         <div>
                             <p>
                                 Fishing is simple: Collect fish/lobsters/crabs, transport them to a fish depot, and sell them for money.<br>
-                                Fishing only spawn in fishing hotspots (marked on the map) and in pure ocean tiles. If there is a slight bit of land in the area, fish likely
-                                will not spawn for you.<br>
-                                Fish can take a while to spawn, so be patient while fishing.
+                                Fish spawn in pure ocean tiles, and more valuable fish spawn deeper in the ocean. You can also head to fish hotspots
+                                to encounter more fish.<br>
+                                If there is a slight bit of land in the area, fish likely will not spawn for you.<br>
+                                Fish can take a while to spawn, so be patient while fishing, or try deep-sea fishing for better rewards.<br>
+                                Note that the server will tell you when you meet/no longer meet fish spawning conditions.
                             </p>
                         </div>
                     </details>
@@ -543,13 +637,106 @@ Full terms governed by the laws of England and Wales.
                                 </li>
 
                                 <li>
-                                    You're not in a fishing hotspot. Fish only spawn in fishing hotspots (marked on the map).
-                                </li>
-
-                                <li>
                                     You're too high up in terms of altitude. You must be close to the sea.
                                 </li>
                             </ul>
+
+                            <p>
+                                The server will notify you when you meet or no longer meet fish spawning conditions.<br>
+                                You can still catch fish outside of hotspots, though hotspots have boosted spawn rates and an increased limit.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>How does mining work?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                Mine ore at mining sites marked on the map, then transport it to an ore depot to sell it for rewards.<br>
+                                Some mining sites are underwater, but the map UI tells you this.<br>
+                                Use <span class="highlight">?minesites</span>/<span class="highlight">?mis</span> to find the closest mining site to you.<br>
+                                Ore depots that are far from mining sites, such as the one in Arctic, offer extravagant rewards. Some ores are more valuable than others, but can be harder to retrieve.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>How does surveying work?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                Around the map, random survey zones are created. Head into a survey zone and stay in it for a set duration to survey it. You must be Rank 25+ to survey zones.<br>
+                                After a zone is surveyed, all players in the zone are rewarded.<br>
+                                Survey zones have a chance of being linked to "Chuckles Surveying LLC". If a zone is linked to the company, you must be part of the company to survey it, but it offers much better rewards. You can tell if a zone is linked by its darker map icon colour and the zone description shown when hovering over the map icon.<br>
+                                Rarely, zones can come with threats. Be careful!
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>What are resources and how do depots work?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                Different resources have different values - some fish and ores are worth more than others.<br>
+                                Fish depots accept fish, while ore depots accept ore. Depots prioritise selling your most valuable resources first, up to their demand.<br>
+                                Use <span class="highlight">?resources</span>/<span class="highlight">?res</span> to view the rewards for all resources, <span class="highlight">?depots</span>/<span class="highlight">?deps</span> to see all depots with their pricing and demand, and <span class="highlight">?inspect (vehicle ID)</span> to inspect the resources in your vehicle and their total value.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>What are seasons?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                Missions features season-based content, introducing fresh content and changes each season.<br>
+                                If the server updates to a new season and you last played on an older season, the join popup will suggest using <span class="highlight">?reset</span>.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>How does vehicle damage affect refunds?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                When your vehicle gets damaged, a damage score is incremented. As this score reaches its limit, your vehicle refund is reduced.<br>
+                                Repairing your vehicle decrements the damage score, which gradually returns your vehicle refund to 100%.<br>
+                                Look at your vehicle while close to see its tooltip, which shows its damage score, how much you will be refunded, and more.<br>
+                                If your vehicle is damaged near where it was spawned or near a registered workbench (marked on the map), it will not reduce your refund.
+                            </p>
+                        </div>
+                    </details>
+
+                    <details name="faq">
+                        <summary>
+                            <iconify-icon icon="ion:help-circle-outline"></iconify-icon>
+                            <p>Are there achievements and guides?</p>
+                        </summary>
+
+                        <div>
+                            <p>
+                                Yes! Missions features over 40 achievements, 15 statistics and 25 rank milestones.<br>
+                                Use <span class="highlight">?achievements</span>, <span class="highlight">?stats</span> and <span class="highlight">?milestones</span> in-game to view them.<br>
+                                There are also in-game guides for missions, fishing, mining, companies and more. Type <span class="highlight">?intro</span> to see the intro guide or <span class="highlight">?guides</span> to see all guides.
+                            </p>
                         </div>
                     </details>
 
@@ -561,6 +748,7 @@ Full terms governed by the laws of England and Wales.
 
                         <div>
                             <p>
+                                If you lose money and end up significantly below your starting funds, the server will send you a hint regarding the <span class="highlight">?reset</span> command.<br>
                                 If you lose all your money and cannot progress whatsoever, you have two options.
                             </p>
 
