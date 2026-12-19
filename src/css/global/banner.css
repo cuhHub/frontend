@@ -61,6 +61,11 @@ body:has(> .header-with-banner) {
     --banner-accent: hsl(355, 78%, 71%);
 }
 
+.banner-info {
+    --banner-background: hsl(208, 36%, 14%);
+    --banner-accent: hsl(213, 78%, 71%);
+}
+
 .header-with-banner + main > section:first-child {
     padding-top: var(--first-section-vertical-padding);
 }
