@@ -18,54 +18,23 @@ Provided "AS IS" without warranty.
 Full terms governed by the laws of England and Wales.
 */
 
-body:has(> .header-with-banner) {
-    overflow-x: clip;
-}
-
-.header-with-banner {
-    position: sticky;
-    top: 0;
-    z-index: 1;
-}
-
-.header-with-banner > header {
-    position: relative;
-}
-
 .banner {
-    padding: var(--gap-2) var(--content-horizontal-padding);
-    background-color: var(--banner-background, var(--bg-color-lighter));
-    border-bottom: 2px solid var(--banner-accent, var(--accent-color));
-}
-
-.banner:not([hidden]) {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
     gap: var(--gap-1);
-}
-
-.banner p {
-    flex: 1 1 32rem;
-    line-height: 1.5;
-    margin: 0;
+    flex-wrap: wrap;
+    padding-block: var(--banner-vertical-padding);
 }
 
 .banner-warning {
-    --banner-background: hsl(38, 38%, 13%);
-    --banner-accent: hsl(40, 85%, 65%);
+    background-color: var(--banner-warning-background-color);
 }
 
 .banner-alert {
-    --banner-background: hsl(355, 36%, 14%);
-    --banner-accent: hsl(355, 78%, 71%);
+    background-color: var(--banner-alert-background-color);
 }
 
 .banner-info {
-    --banner-background: hsl(208, 36%, 14%);
-    --banner-accent: hsl(213, 78%, 71%);
-}
-
-.header-with-banner + main > section:first-child {
-    padding-top: var(--first-section-vertical-padding);
+    background-color: var(--banner-info-background-color);
 }

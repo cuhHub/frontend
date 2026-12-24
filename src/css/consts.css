@@ -80,6 +80,11 @@ Full terms governed by the laws of England and Wales.
     --secondary-button-hover-color: hsl(224, 100%, 64%);
     --secondary-button-hover-border-color: hsl(214, 100%, 75%);
 
+    /* Banners */
+    --banner-warning-background-color: hsl(38, 38%, 13%);
+    --banner-alert-background-color: hsl(355, 36%, 14%);
+    --banner-info-background-color: hsl(208, 36%, 14%);
+
     /* Header */
     --header-title-font-size: 35px;
     --header-vertical-padding: 25px;
@@ -93,6 +98,7 @@ Full terms governed by the laws of England and Wales.
     --first-section-vertical-padding: 100px;
     --section-vertical-padding: 150px;
     --content-horizontal-padding: 200px;
+    --banner-vertical-padding: 20px;
 
     /* Animation */
     --transition-duration: 0.3s;

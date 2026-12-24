@@ -27,6 +27,6 @@ export const Banner = {};
 */
 Banner.init = function() {
     $(".banner-dismiss").on("click", function() {
-        $(this).closest(".banner").prop("hidden", true);
+        $(this).closest(".banner").remove();
     });
 }
