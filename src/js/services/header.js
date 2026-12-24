@@ -44,14 +44,17 @@ Header.attach = function() {
     Updates header height CSS.
 */
 Header.updateCSS = function() {
-    CSS.setCSSVariable("header-height", this.HEADER_ELEMENT.outerHeight() + "px");
+    const bannerHeight = this.HEADER_ELEMENT.children(".banner").toArray()
+        .reduce((height, element) => height + $(element).outerHeight(), 0);
+
+    CSS.setCSSVariable("header-height", (this.HEADER_ELEMENT.innerHeight() - bannerHeight) + "px");
 }
 
 /**
     Handles scroll events.
 */
 Header._scrollHandler = function() {
-    if (window.scrollY > Header.HEADER_ELEMENT.height()) {
+    if (window.scrollY > Header.HEADER_ELEMENT.height() / 4) {
         Header.detach();
     } else {
         Header.attach();

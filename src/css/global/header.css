@@ -20,22 +20,38 @@ Full terms governed by the laws of England and Wales.
 
 header {
     position: fixed;
-    width: 100%;
-    padding: var(--header-vertical-padding) var(--content-horizontal-padding);
     z-index: 1;
     display: flex;
-    justify-content: space-between;
-    align-items: center;
+    flex-direction: column;
+    width: 100%;
+}
+
+header > * {
+    padding: var(--header-vertical-padding) var(--content-horizontal-padding);
     border-bottom: solid 1px var(--border-color-on-dark);
     background-color: transparent;
     backdrop-filter: blur(5px);
     transition: var(--transition-duration);
 }
 
-.header-detached {
+.header-detached > * {
     background-color: var(--bg-color-darker-translucent);
     backdrop-filter: blur(25px);
     filter: drop-shadow(0 0 5px var(--shadow-color));
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.header-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gap-1);
+    width: 100%;
 }
 
 .header-title {
