@@ -21,6 +21,7 @@ Full terms governed by the laws of England and Wales.
 .banner {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     gap: var(--gap-1);
     flex-wrap: wrap;
     padding-block: var(--banner-vertical-padding);
